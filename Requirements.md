@@ -1,0 +1,2 @@
+[SRS Document](https://drive.google.com/file/d/1w-jS-2xv21549DzbAdenfn62-Wqz8XJg/view?usp=sharing)<br>
+[Architectural Requirements](https://drive.google.com/file/d/1-yv-Ep1Df98Y7AWi6NHTBwGkostk80df/view?usp=sharing)
